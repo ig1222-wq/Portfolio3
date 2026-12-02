@@ -1,0 +1,15 @@
+Console.Write("Введите первое число: ");
+double a = double.Parse(Console.ReadLine());
+
+Console.Write("Введите второе число: ");
+double b = double.Parse(Console.ReadLine());
+
+double sum = a + b;
+double diff = a - b;
+double prod = a * b;
+double div = a / b;
+
+Console.WriteLine("Сумма: " + sum);
+Console.WriteLine("Разность: " + diff);
+Console.WriteLine("Произведение: " + prod);
+Console.WriteLine("Частное: " + div);
